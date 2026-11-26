@@ -1,0 +1,38 @@
+Class balance: [9453  547]  (positive rate = 5.47%)
+
+Majority baseline - 5-fold stratified CV (mean +/- std):
+  accuracy  0.9453 +/- 0.0000
+  precision 0.0000 +/- 0.0000
+  recall    0.0000 +/- 0.0000
+  f1        0.0000 +/- 0.0000
+  roc_auc   0.5000 +/- 0.0000
+  pr_auc    0.0547 +/- 0.0000
+
+Logistic Regression - 5-fold stratified CV (mean +/- std):
+  accuracy  0.9536 +/- 0.0028
+  precision 0.8535 +/- 0.1099
+  recall    0.1805 +/- 0.0373
+  f1        0.2973 +/- 0.0567
+  roc_auc   0.8082 +/- 0.0125
+  pr_auc    0.4158 +/- 0.0500
+
+Random Forest - 5-fold stratified CV (mean +/- std):
+  accuracy  0.9664 +/- 0.0029
+  precision 0.9582 +/- 0.0340
+  recall    0.4024 +/- 0.0456
+  f1        0.5657 +/- 0.0491
+  roc_auc   0.9086 +/- 0.0115
+  pr_auc    0.7147 +/- 0.0225
+
+Positives per validation fold: [82, 82, 82, 82, 82]
+
+Logistic Regression @ tuned threshold 0.280: accuracy=0.951, precision=0.600, recall=0.328, f1=0.425, tn=2333, fp=30, fn=92, tp=45
+
+Random Forest @ tuned threshold 0.223: accuracy=0.963, precision=0.700, recall=0.562, f1=0.623, tn=2330, fp=33, fn=60, tp=77
+
+TEST-SET RESULTS (threshold 0.5):
+  Majority baseline    accuracy=0.945 precision=0.000 recall=0.000 f1=0.000 roc_auc=0.500 pr_auc=0.055 | TN=2363 FP=0 FN=137 TP=0
+  Logistic Regression  accuracy=0.955 precision=0.903 recall=0.204 f1=0.333 roc_auc=0.790 pr_auc=0.403 | TN=2360 FP=3 FN=109 TP=28
+  Random Forest        accuracy=0.964 precision=0.926 recall=0.365 f1=0.524 roc_auc=0.895 pr_auc=0.651 | TN=2359 FP=4 FN=87 TP=50
+
+Saved figures/ and results.json
